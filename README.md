@@ -5,7 +5,7 @@
 **Student Name:** Grace Kabange  
 **Programme:** Environmental Management System  
 **Institution:** Information and Communications University  
-**GitHub Repository:** Add repository URL here
+**GitHub Repository:** https://github.com/kabangegrace/grace-kabange-environmental-portfolio.git 
 
 ---
 
@@ -13,7 +13,7 @@
 
 ### Type of Website
 
-I created a personal academic and professional portfolio website for Grace Kabange, a student studying Environmental Management System at Information and Communications University.
+I created a personal academic and professional portfolio website Grace Kabange, a student studying Environmental Management System at Information and Communications University.
 
 The website contains:
 
@@ -222,5 +222,5 @@ If I had more time, I would improve the website by:
 ## Submission Information
 
 **Student Name:** Grace Kabange  
-**Student ID:** Add Student ID  
-**GitHub Repository:** Add Repository URL
+**Student ID:** 2208356870 
+**GitHub Repository:** https://github.com/kabangegrace/grace-kabange-environmental-portfolio.git
